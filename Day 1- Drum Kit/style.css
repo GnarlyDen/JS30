@@ -1,0 +1,50 @@
+button {
+    padding: 0;
+}
+
+body {
+    background-image: url('background.jpg');
+    background-repeat: no-repeat;
+    display: flex;
+    height: 100vh;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+#drum-kit-btns {
+    display: flex;
+    flex-direction: row;
+    width: fit-content;
+    height:fit-content;
+    column-gap: clamp(5px, 1vw, 25px);
+}
+
+.drum-kit-btn {
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: black solid 3px;
+    width: 65px;
+    height: 65px;
+    aspect-ratio: 1 / 1;
+    justify-content: center;
+    align-items: center;
+}
+
+.drum-kit-btn-lbls {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.drum-kit-btn-main-text {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.drum-kit-btn-sub-text {
+    color: rgb(234, 228, 47);
+    font-weight: 600;
+    font-size: 10px;
+} 
