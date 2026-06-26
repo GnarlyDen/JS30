@@ -1,0 +1,9 @@
+the main difference between my code and the example code is the fact that there isn't a transition briding between the playing and non-playing button states in mine.
+This means I lack the extra lines of code that align the transition's duration with the toggling of the 'playing' button class.
+
+What I missed:
+an event listener 'transitionend' that listens to the btn transions ending and removes the 'playing' class from the button.
+    Since, the are multiple transitions that end after a button is played (border colour change, text size change...)
+    the listener funtion only executes for the transform event.
+the audio elements used in html ( i kept all the sound code in js, which I still prefer)
+the key codes being used instead of key characters

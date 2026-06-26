@@ -9,6 +9,7 @@ drumBtns.forEach((btn) => {
     btn.addEventListener('click', (event) => {
         drumAudio.play();
         flashBtnState(btn);
+        drumAudio.currentTime = 0;
     })
 
     const drumBtnLetter = btn.querySelector('.drum-kit-btn-main-text').innerText;
@@ -26,5 +27,5 @@ function flashBtnState(drumBtn){
     console.log(drumBtn);
     setTimeout(() => {
         drumBtn.classList.remove('playing')
-    }, 500);
+    }, 250);
 }
